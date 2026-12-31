@@ -1,0 +1,24 @@
+--- Generator & Yield Test ---
+  [countdown] Starting from 2
+Manual next 1: 2
+Manual next 2: 1
+Manual next 3: Liftoff!
+
+Running combined_stream():
+ -> --- Header ---
+  [countdown] Starting from 3
+ -> 3
+ -> 2
+ -> 1
+ -> Liftoff!
+  [countdown] Generator closed/finished.
+ -> --- Even Squared Fibs ---
+ -> 0
+ -> 4
+ -> 64
+ -> 1156
+ -> --- Footer ---
+
+Testing StopIteration:
+  [countdown] Generator closed/finished.
+Caught expected StopIteration on exhausted generator!

@@ -1,0 +1,12 @@
+{
+  "name": "jython-js",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Python subset interpreter written in JavaScript, for Node.js and the browser",
+  "main": "src/node/jython.js",
+  "bin": { "jython": "src/node/jython.js" },
+  "browser": "src/browser/jython.js",
+  "scripts": { "test": "node tests/run.js", "serve": "node scripts/serve.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

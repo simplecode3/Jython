@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imports · Jython docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>Jython docs</strong><nav><a href="index.html">Home</a><a href="start.html">Getting started</a><a href="dom.html">DOM library</a><a href="imports.html" aria-current="page">Imports</a><a href="interpreter.html">Interpreter</a><a href="playground.html">Playground</a></nav></header>
+<main>
+<h1>Imports</h1>
+<h2>Python files and folders</h2><pre><code>import helper
+from pkg import tool
+from . import sibling      # inside a package</code></pre><h2>JavaScript in the browser</h2><pre><code>import lib.js
+import &quot;https://example.com/com.js&quot; as com
+lib.greeting(&quot;Ali&quot;)</code></pre><p>A remote file loads its own imports from its own server, which must allow CORS. These forms are Jython extensions that CPython rejects. A plain <code>import folder</code> needs <code>__init__.py</code> in the browser.</p><h2>JavaScript in Node.js</h2><pre><code>import javascript
+x = javascript.loads(&quot;lib.js&quot;)
+print(x.greeting(&quot;Ali&quot;))</code></pre><p>Export functions with <code>module.exports</code>. Import only code you trust.</p>
+</main>
+</body>
+</html>

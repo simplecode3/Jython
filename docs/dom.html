@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOM library · Jython docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>Jython docs</strong><nav><a href="index.html">Home</a><a href="start.html">Getting started</a><a href="dom.html" aria-current="page">DOM library</a><a href="imports.html">Imports</a><a href="interpreter.html">Interpreter</a><a href="playground.html">Playground</a></nav></header>
+<main>
+<h1>DOM library</h1>
+<p>Browser only. Begin with <code>import DOM</code>.</p><pre><code>import DOM
+
+DOM.create(&quot;button&quot;, &quot;body&quot;, text=&quot;Click me&quot;, id=&quot;go&quot;)
+
+@DOM.on(&quot;#go&quot;, &quot;click&quot;)
+def clicked(event):
+    DOM.text(&quot;#go&quot;, &quot;Clicked!&quot;)</code></pre><table><tr><td><code>select(css)</code></td><td>First match, or None</td></tr><tr><td><code>select_all(css)</code></td><td>List of matches</td></tr><tr><td><code>get(id)</code></td><td>Element by id</td></tr><tr><td><code>create(tag, parent, text=, id=, class_name=, html=)</code></td><td>New element</td></tr><tr><td><code>text(target, value)</code></td><td>Set text; omit value to read</td></tr><tr><td><code>html(target, value)</code></td><td>Set HTML; omit value to read</td></tr><tr><td><code>remove(target)</code></td><td>Delete element</td></tr><tr><td><code>on(target, event, handler)</code></td><td>Listen; also a decorator</td></tr><tr><td><code>off(target, event, handler)</code></td><td>Stop listening</td></tr><tr><td><code>asset(path)</code></td><td>URL beside the current .py file</td></tr><tr><td><code>window, document, console, body</code></td><td>Browser objects</td></tr></table><p>A target is an element or a CSS selector (first match only). Handlers may take the event or no arguments. Elements keep their usual JavaScript properties, such as <code>el.style.color</code> and <code>el.classList</code>.</p><p><strong>Safety:</strong> show user input with <code>text</code>, never <code>html</code>.</p>
+</main>
+</body>
+</html>

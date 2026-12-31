@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started · Jython docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>Jython docs</strong><nav><a href="index.html">Home</a><a href="start.html" aria-current="page">Getting started</a><a href="dom.html">DOM library</a><a href="imports.html">Imports</a><a href="interpreter.html">Interpreter</a><a href="playground.html">Playground</a></nav></header>
+<main>
+<h1>Getting started</h1>
+<h2>Browser</h2><p>Copy <code>jython.js</code> next to your page.</p><pre><code>&lt;head&gt;
+  &lt;script src=&quot;jython.js&quot; defer&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;script type=&quot;text/python&quot; src=&quot;main.py&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;</code></pre><p>Loading a <code>.py</code> file needs a web server. Inline scripts also work from a local file. Always close with <code>&lt;/script&gt;</code>. <code>print()</code> writes to the browser console, and to <code>&lt;pre id="python-output"&gt;</code> if present.</p><h2>Node.js 18 or newer</h2><pre><code>node src/node/jython.js script.py arg1 arg2</code></pre>
+</main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+loading shapes
+1 2 2 3 bump
+12.57 True 1.00
+from lib 4.0 2
+{"a": [1, 2.5, true, null], "b": "\u00e9"} True
+{
+  "a": [
+    1,
+    2.5,
+    true,
+    null
+  ],
+  "b": "\u00e9"
+}
+2 True 3
+No module named 'nope'
+ImportError

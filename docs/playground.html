@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playground · Jython docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>Jython docs</strong><nav><a href="index.html">Home</a><a href="start.html">Getting started</a><a href="dom.html">DOM library</a><a href="imports.html">Imports</a><a href="interpreter.html">Interpreter</a><a href="playground.html" aria-current="page">Playground</a></nav></header>
+<main>
+<h1>Playground</h1>
+<textarea id="code" rows="10" spellcheck="false">for i in range(3):
+    print("Hello", i)</textarea><p><button id="run">Run</button></p><pre id="python-output"></pre><script src="jython.js"></script><script>document.getElementById("run").onclick=()=>{document.getElementById("python-output").textContent="";jython.run(document.getElementById("code").value)};</script>
+</main>
+</body>
+</html>

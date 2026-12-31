@@ -1,0 +1,3 @@
+code 7 7 MyError('code 7') True
+KeyError
+IndexError

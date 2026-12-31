@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interpreter · Jython docs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>Jython docs</strong><nav><a href="index.html">Home</a><a href="start.html">Getting started</a><a href="dom.html">DOM library</a><a href="imports.html">Imports</a><a href="interpreter.html" aria-current="page">Interpreter</a><a href="playground.html">Playground</a></nav></header>
+<main>
+<h1>Interpreter</h1>
+<h2>Built-in libraries</h2><table><tr><td><code>Browser</code></td><td>random, DOM</td></tr><tr><td><code>Node.js</code></td><td>math, random, time, json, sys, os, javascript (common functions only)</td></tr></table><h2>Supported</h2><p>Functions, classes, inheritance, decorators, generators with <code>send()</code>, comprehensions, exceptions, <code>with</code>, f-strings and one-line blocks.</p><h2>Differences from Python</h2><ul><li>Integers are exact only up to 2^53.</li><li>No <code>async</code>/<code>await</code>, <code>match</code> or C extensions such as numpy.</li><li><code>yield</code> works as a statement or directly after <code>=</code>.</li><li>No tracebacks, and some error messages differ.</li><li><code>open()</code> is not available in the browser.</li><li>A long loop freezes the tab. Use <code>DOM.window.setTimeout</code>.</li><li>Code is <strong>not sandboxed</strong>.</li></ul><h2>How it works</h2><p>A lexer turns source into tokens, a parser builds a syntax tree, and an evaluator walks that tree. Generators are built on JavaScript generators.</p>
+</main>
+</body>
+</html>
